@@ -123,6 +123,10 @@
           }
         }
       }
-    }},
-  "defaultProject": "chatbot"
+    }
+  },
+  "defaultProject": "chatbot",
+  "cli": {
+    "analytics": "c4802b64-fd16-4045-8f01-feb41d4acdc3"
+  }
 }
